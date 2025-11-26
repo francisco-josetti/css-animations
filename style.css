@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body{
+ background: linear-gradient(45deg, rgb(109, 109, 179), rgb(61, 61, 107));
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    position: relative;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+footer ul li{
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px #0000005d;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: .2s;
+}
+
+footer ul li:hover{
+    width: 180px;
+}
+
+footer ul li span{
+    position: absolute;
+}
+
+footer ul li .icon{
+    color: #ccc;
+    font-size: 1.4em;
+    transition: .2s;
+}
+
+footer ul li .text{
+    color: #ffffff;
+    font-size: 18px;
+    transform: scale(0);
+    transition: .2s;
+    transition-delay: .1s;
+}
+
+footer ul li:hover .text{
+    transform: scale(1);
+}
+
+footer ul li:hover .icon{
+    transform: scale(0);
+}
+
+footer ul li::before{
+    content: '';
+    position: absolute;
+    background-image: linear-gradient(45deg, var(--cor1), var(--cor2));
+    inset: 0;
+    opacity: 0;
+    border-radius: 60px;
+}
+
+ul li:hover::before{
+    opacity: 1;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    align-items: center;
+    background-color: transparent;
+    height: 4rem;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    border-bottom: 0.5px solid rgb(83, 83, 83);
+    z-index: 100000;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin-right: 1.5rem;
+}
+
+h1{
+    color: #ffffff;
+    font-weight: 200;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    position: relative;
+}
+
+nav a::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(135deg, rgb(166, 166, 209), rgb(213, 213, 219));
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: 0.5s ease-in-out;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+.primeira{
+    background: linear-gradient(45deg, rgb(109, 109, 179), rgb(61, 61, 107));
+    height: 30rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.primeira h2{
+    color: #ffffff;
+    font-weight: 200;
+    font-size: 4rem;
+}
+
+.primeira p{
+    color: rgb(102, 102, 214);
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.button{
+    color: #ffffff;
+    text-decoration: none;
+    margin-top: 8rem;
+    padding: 10px 20px;
+    border: 0.5px solid #ffffff;
+    border-radius: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+.button span{
+    position: relative;
+}
+
+.bts{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.button::before{
+    content: '';
+    background-color: #ffffff;
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width .8s, height .8s;
+}
+
+.button:hover::before{
+    width: 1000px;
+    height: 1000px;
+}
+
+.button:hover{
+    color: rgb(46, 46, 90);
+    
+}
+
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "bloco bloco"
+    "bloco bloco";
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background-color: rgb(48, 47, 47);
+    height: 35rem;
+    width: 100%;
+    box-shadow: 0 8px 5px #2e1e385d;
+}
+
+h2{
+    color: #ffffff;
+    font-weight: 200;
+    font-size: 2rem;
+}
+
+.bloco p{
+    color: #5c5959;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.bloco{
+    padding: 10px 20px;
+    box-shadow: 0 8px 10px #0000005d;
+    border-radius: 5px;
+    height: 14rem;
+    text-align: center;
+    padding-top: 3.5rem;
+}
+
+.fundo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+}
+
+footer h2{
+    text-align: center;
+    font-size: 4rem;
+}
+
+footer{
+    padding-top: 4rem;
+}
+
+footer a{
+    padding-top: 1rem ;
+}
+
+.contato{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    height: 10rem;
+}
